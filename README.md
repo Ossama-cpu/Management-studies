@@ -66,4 +66,4 @@ Consulter le "sommaire des Fondements du Management" (01-Fondements/Sommaire.md)
 
 ---
 
-Management Academy — Learn, Understand, Analyze and Manage.
+Management Studies — Learn, Understand, Analyze and Manage.
